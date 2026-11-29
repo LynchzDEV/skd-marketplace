@@ -4,7 +4,7 @@
     {
       "id": "clickup-board",
       "repo": "https://github.com/LynchzDEV/skd-plugin-clickup",
-      "ref": "v1.7.0",
+      "ref": "v1.12.0",
       "name": "ClickUp board",
       "description": "See a ClickUp board and start a chat or terminal on any task, with the task already explained to the AI. Also the queue source: reads cards with the same detail as the ClickUp MCP, images downloaded, and posts updates.",
       "runtime": "isolated"
@@ -31,6 +31,14 @@
       "ref": "v0.1.18",
       "name": "fixstack",
       "description": "KlangTech: paste a ClickUp feedback card, pick a mockup variant, and the flow builds, reviews, ships to UAT and offers a Deploy prod button. Needs the ClickUp board plugin and access to the private repo.",
+      "runtime": "isolated"
+    },
+    {
+      "id": "auth",
+      "repo": "https://github.com/LynchzDEV/skd-plugin-auth",
+      "ref": "v0.1.0",
+      "name": "Sign-in",
+      "description": "Team sign-in for Shikidan: keeps the user list and checks passwords.",
       "runtime": "isolated"
     }
   ]
